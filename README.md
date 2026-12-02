@@ -881,11 +881,11 @@ If you find a bug or have an idea for improving the retrieval pipeline, feel fre
 
 ## 👨‍💻 Author
 
-**Abhishek Sirigari**
+**Md Rashid Azam**
 
 Software Engineer | React.js | JavaScript | Generative AI
 
-[GitHub](https://github.com/abhisheksirigari)
+[GitHub](https://github.com/rashidazam)
 
 ---
 
